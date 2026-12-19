@@ -1,5 +1,7 @@
 # Bill Splitter
 
+[![Tests](https://github.com/vladsu-dev/bill-splitter/actions/workflows/tests.yml/badge.svg)](https://github.com/vladsu-dev/bill-splitter/actions/workflows/tests.yml)
+
 Консольный калькулятор, который делит счёт из ресторана между друзьями. Можно включить режим «счастливчика»: случайный друг платит ноль, а остальные делят счёт между собой.
 
 ## Возможности
@@ -69,3 +71,7 @@ python -m unittest discover -s tests -v
 - отделять бизнес-логику от ввода-вывода, чтобы её можно было тестировать.
 
 Проект выполнен в рамках курса **Python Developer** на [Hyperskill](https://hyperskill.org/).
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Vladislav Subarev.
